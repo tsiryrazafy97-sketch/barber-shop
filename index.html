@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barber Shop</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#111;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1200') center/cover;
+}
+
+h1{
+font-size:50px;
+margin:0;
+}
+
+p{
+font-size:20px;
+}
+
+.btn{
+padding:15px 30px;
+background:gold;
+color:black;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+margin-top:20px;
+}
+
+section{
+padding:50px 20px;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:#222;
+padding:20px;
+border-radius:15px;
+}
+
+footer{
+background:#000;
+padding:20px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FreshCut Barber</h1>
+<p>Style moderne • Coupe premium</p>
+
+<a class="btn" href="https://wa.me/261345246132">
+Réserver
+</a>
+</header>
+
+<section>
+<h2>Nos Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Coupe Homme</h3>
+<p>5000 Ar</p>
+</div>
+
+<div class="card">
+<h3>Barbe</h3>
+<p>3000 Ar</p>
+</div>
+
+<div class="card">
+<h3>Coupe + Barbe</h3>
+<p>7000 Ar</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>📍 Antananarivo</p>
+<p>📞 034 52 461 32</p>
+</footer>
+
+</body>
+</html>
